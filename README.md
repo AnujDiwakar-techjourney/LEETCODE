@@ -106,4 +106,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/3882-minimum-xor-path-in-a-grid) |
+## Two Pointers
+|  |
+| ------- |
+| [0125-valid-palindrome](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0125-valid-palindrome) |
+## String
+|  |
+| ------- |
+| [0125-valid-palindrome](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0125-valid-palindrome) |
 <!---LeetCode Topics End-->
