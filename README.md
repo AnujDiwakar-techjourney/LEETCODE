@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0035-search-insert-position) |
 | [0204-count-primes](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0204-count-primes) |
+| [0268-missing-number](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0283-move-zeroes) |
 | [0493-reverse-pairs](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0493-reverse-pairs) |
 | [0704-binary-search](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0704-binary-search) |
@@ -26,12 +27,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0001-two-sum) |
 | [0205-isomorphic-strings](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0268-missing-number) |
 ## Binary Search
 |  |
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0035-search-insert-position) |
+| [0268-missing-number](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0268-missing-number) |
 | [0493-reverse-pairs](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0493-reverse-pairs) |
 | [0704-binary-search](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0704-binary-search) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/1838-frequency-of-the-most-frequent-element) |
@@ -64,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0009-palindrome-number](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0009-palindrome-number) |
 | [0204-count-primes](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0204-count-primes) |
+| [0268-missing-number](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0268-missing-number) |
 | [0507-perfect-number](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0509-fibonacci-number) |
 | [1903-largest-odd-number-in-string](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/1903-largest-odd-number-in-string) |
@@ -104,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0242-valid-anagram](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0268-missing-number) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/1838-frequency-of-the-most-frequent-element) |
 ## Prefix Sum
 |  |
@@ -117,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0268-missing-number) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Matrix
 |  |
