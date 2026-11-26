@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0704-binary-search](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0704-binary-search) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/1838-frequency-of-the-most-frequent-element) |
+| [2149-rearrange-array-elements-by-sign](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/2149-rearrange-array-elements-by-sign) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Hash Table
@@ -135,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0125-valid-palindrome](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0125-valid-palindrome) |
 | [0283-move-zeroes](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0283-move-zeroes) |
+| [2149-rearrange-array-elements-by-sign](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/2149-rearrange-array-elements-by-sign) |
 ## String
 |  |
 | ------- |
@@ -164,5 +166,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [2149-rearrange-array-elements-by-sign](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/2149-rearrange-array-elements-by-sign) |
 | [3360-stone-removal-game](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/3360-stone-removal-game) |
 <!---LeetCode Topics End-->
