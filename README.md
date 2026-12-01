@@ -51,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0268-missing-number) |
 | [0493-reverse-pairs](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0493-reverse-pairs) |
 | [0704-binary-search](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0704-binary-search) |
+| [1201-ugly-number-iii](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/1201-ugly-number-iii) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/1838-frequency-of-the-most-frequent-element) |
 ## Divide and Conquer
 |  |
@@ -86,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0268-missing-number) |
 | [0507-perfect-number](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0509-fibonacci-number) |
+| [1201-ugly-number-iii](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/1201-ugly-number-iii) |
 | [1903-largest-odd-number-in-string](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/1903-largest-odd-number-in-string) |
 | [3360-stone-removal-game](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/3360-stone-removal-game) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/3411-maximum-subarray-with-equal-products) |
@@ -98,6 +100,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0204-count-primes) |
+| [1201-ugly-number-iii](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/1201-ugly-number-iii) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Primality Test
 |  |
@@ -222,4 +225,24 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0229-majority-element-ii](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0229-majority-element-ii) |
+## Combinatorics
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/1201-ugly-number-iii) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
