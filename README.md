@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0088-merge-sorted-array) |
 | [0118-pascals-triangle](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0119-pascals-triangle-ii) |
+| [0128-longest-consecutive-sequence](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0128-longest-consecutive-sequence) |
 | [0152-maximum-product-subarray](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0152-maximum-product-subarray) |
 | [0204-count-primes](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0204-count-primes) |
 | [0229-majority-element-ii](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0229-majority-element-ii) |
@@ -40,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0001-two-sum) |
 | [0073-set-matrix-zeroes](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0073-set-matrix-zeroes) |
+| [0128-longest-consecutive-sequence](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0128-longest-consecutive-sequence) |
 | [0205-isomorphic-strings](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0205-isomorphic-strings) |
 | [0229-majority-element-ii](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0242-valid-anagram) |
@@ -217,6 +219,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Union-Find
 |  |
 | ------- |
+| [0128-longest-consecutive-sequence](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0128-longest-consecutive-sequence) |
 | [2076-process-restricted-friend-requests](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/2076-process-restricted-friend-requests) |
 ## Graph Theory
 |  |
