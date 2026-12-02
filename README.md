@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0075-sort-colors) |
 | [0118-pascals-triangle](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0119-pascals-triangle-ii) |
+| [0152-maximum-product-subarray](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0152-maximum-product-subarray) |
 | [0204-count-primes](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0204-count-primes) |
 | [0229-majority-element-ii](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0268-missing-number) |
@@ -144,6 +145,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0053-maximum-subarray) |
 | [0118-pascals-triangle](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0119-pascals-triangle-ii) |
+| [0152-maximum-product-subarray](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0152-maximum-product-subarray) |
 | [0509-fibonacci-number](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0509-fibonacci-number) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Bit Manipulation
