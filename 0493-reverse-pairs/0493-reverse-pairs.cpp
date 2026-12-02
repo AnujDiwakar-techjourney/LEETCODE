@@ -1,12 +1,10 @@
 class Solution {
 public:
-    // Merge function
     void merge(vector<int>& arr, int low, int mid, int high) {
         vector<int> temp;
         int left = low;
         int right = mid + 1;
 
-        // Merge two sorted halves
         while (left <= mid && right <= high) {
             if (arr[left] <= arr[right]) {
                 temp.push_back(arr[left++]);
@@ -15,17 +13,14 @@ public:
             }
         }
 
-        // Remaining elements
         while (left <= mid) temp.push_back(arr[left++]);
         while (right <= high) temp.push_back(arr[right++]);
 
-        // Copy back
         for (int i = low; i <= high; i++) {
             arr[i] = temp[i - low];
         }
     }
 
-    // Count reverse pairs
     int countPairs(vector<int>& arr, int low, int mid, int high) {
         int right = mid + 1;
         int cnt = 0;
@@ -36,7 +31,6 @@ public:
         return cnt;
     }
 
-    // Modified merge sort
     int mergeSort(vector<int>& arr, int low, int high) {
         if (low >= high) return 0;
         int mid = (low + high) / 2;
@@ -47,7 +41,6 @@ public:
         return cnt;
     }
 
-    // Main function
     int reversePairs(vector<int>& arr) {
         return mergeSort(arr, 0, arr.size() - 1);
     }
