@@ -6,7 +6,7 @@ public:
             int mid = start + (end - start) / 2;
             if (nums[mid] == target) {
                 ans = mid;
-                end = mid - 1; // keep searching left
+                end = mid - 1; 
             } else if (nums[mid] < target) {
                 start = mid + 1;
             } else {
@@ -22,7 +22,7 @@ public:
             int mid = start + (end - start) / 2;
             if (nums[mid] == target) {
                 ans = mid;
-                start = mid + 1; // keep searching right
+                start = mid + 1; 
             } else if (nums[mid] < target) {
                 start = mid + 1;
             } else {
