@@ -206,6 +206,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0796-rotate-string](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0796-rotate-string) |
 | [1903-largest-odd-number-in-string](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/1903-largest-odd-number-in-string) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/2124-check-if-all-as-appears-before-all-bs) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/3884-first-matching-character-from-both-ends) |
 ## Trie
 |  |
@@ -229,6 +230,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0054-spiral-matrix) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/2149-rearrange-array-elements-by-sign) |
 | [3360-stone-removal-game](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/3360-stone-removal-game) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Quicksort
 |  |
 | ------- |
@@ -278,4 +280,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0069-sqrtx) |
+## Stack
+|  |
+| ------- |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/3561-resulting-string-after-adjacent-removals) |
 <!---LeetCode Topics End-->
