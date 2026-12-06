@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/1838-frequency-of-the-most-frequent-element) |
+| [2097-valid-arrangement-of-pairs](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/2097-valid-arrangement-of-pairs) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/2149-rearrange-array-elements-by-sign) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/3882-minimum-xor-path-in-a-grid) |
@@ -253,6 +254,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2076-process-restricted-friend-requests](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/2076-process-restricted-friend-requests) |
+| [2097-valid-arrangement-of-pairs](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/2097-valid-arrangement-of-pairs) |
 ## Counting
 |  |
 | ------- |
@@ -289,4 +291,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/3561-resulting-string-after-adjacent-removals) |
+## Depth-First Search
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/2097-valid-arrangement-of-pairs) |
+## Eulerian Circuit
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/2097-valid-arrangement-of-pairs) |
+## Eulerian Path
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/2097-valid-arrangement-of-pairs) |
+## Semi-Eulerian Graph
+|  |
+| ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/2097-valid-arrangement-of-pairs) |
 <!---LeetCode Topics End-->
