@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1838-frequency-of-the-most-frequent-element](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [2097-valid-arrangement-of-pairs](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/2097-valid-arrangement-of-pairs) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/2149-rearrange-array-elements-by-sign) |
+| [2643-row-with-maximum-ones](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/2643-row-with-maximum-ones) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Hash Table
@@ -198,6 +199,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0073-set-matrix-zeroes) |
+| [2643-row-with-maximum-ones](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/2643-row-with-maximum-ones) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Two Pointers
 |  |
