@@ -66,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0268-missing-number) |
 | [0560-subarray-sum-equals-k](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0560-subarray-sum-equals-k) |
+| [1915-number-of-wonderful-substrings](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/1915-number-of-wonderful-substrings) |
 ## Binary Search
 |  |
 | ------- |
@@ -186,6 +187,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0410-split-array-largest-sum](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0410-split-array-largest-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0560-subarray-sum-equals-k) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/1838-frequency-of-the-most-frequent-element) |
+| [1915-number-of-wonderful-substrings](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/1915-number-of-wonderful-substrings) |
 | [2256-minimum-average-difference](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/2256-minimum-average-difference) |
 ## Dynamic Programming
 |  |
@@ -203,6 +205,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0268-missing-number) |
+| [1915-number-of-wonderful-substrings](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/1915-number-of-wonderful-substrings) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Matrix
 |  |
@@ -241,6 +244,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1021-remove-outermost-parentheses](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1903-largest-odd-number-in-string](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/1903-largest-odd-number-in-string) |
+| [1915-number-of-wonderful-substrings](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/1915-number-of-wonderful-substrings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/3561-resulting-string-after-adjacent-removals) |
