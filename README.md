@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0039-combination-sum](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0040-combination-sum-ii) |
 | [0048-rotate-image](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0048-rotate-image) |
+| [0051-n-queens](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0073-set-matrix-zeroes) |
@@ -407,8 +408,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0022-generate-parentheses) |
 | [0039-combination-sum](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0040-combination-sum-ii) |
+| [0051-n-queens](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0051-n-queens) |
 | [0078-subsets](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0079-word-search) |
 | [0131-palindrome-partitioning](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0131-palindrome-partitioning) |
 | [0216-combination-sum-iii](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0216-combination-sum-iii) |
+## Algorithm X
+|  |
+| ------- |
+| [0051-n-queens](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0051-n-queens) |
 <!---LeetCode Topics End-->
