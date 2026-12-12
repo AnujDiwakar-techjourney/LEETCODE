@@ -209,6 +209,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0053-maximum-subarray) |
 | [0118-pascals-triangle](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0119-pascals-triangle-ii) |
+| [0131-palindrome-partitioning](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0131-palindrome-partitioning) |
 | [0152-maximum-product-subarray](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0152-maximum-product-subarray) |
 | [0410-split-array-largest-sum](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0410-split-array-largest-sum) |
 | [0509-fibonacci-number](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0509-fibonacci-number) |
@@ -258,6 +259,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0017-letter-combinations-of-a-phone-number](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0022-generate-parentheses](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0022-generate-parentheses) |
 | [0125-valid-palindrome](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0125-valid-palindrome) |
+| [0131-palindrome-partitioning](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0131-palindrome-partitioning) |
 | [0205-isomorphic-strings](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0242-valid-anagram) |
 | [0796-rotate-string](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0796-rotate-string) |
@@ -402,5 +404,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0039-combination-sum](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0040-combination-sum-ii) |
 | [0078-subsets](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0078-subsets) |
+| [0131-palindrome-partitioning](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0131-palindrome-partitioning) |
 | [0216-combination-sum-iii](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0216-combination-sum-iii) |
 <!---LeetCode Topics End-->
