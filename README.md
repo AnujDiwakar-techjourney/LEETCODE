@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [1901-find-a-peak-element-ii](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/1901-find-a-peak-element-ii) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2097-valid-arrangement-of-pairs](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/2097-valid-arrangement-of-pairs) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2256-minimum-average-difference](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/2256-minimum-average-difference) |
@@ -221,6 +222,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0509-fibonacci-number](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0509-fibonacci-number) |
 | [0877-stone-game](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0877-stone-game) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Bit Manipulation
 |  |
@@ -239,6 +241,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0079-word-search](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0079-word-search) |
 | [0240-search-a-2d-matrix-ii](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0240-search-a-2d-matrix-ii) |
 | [1901-find-a-peak-element-ii](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/1901-find-a-peak-element-ii) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2643-row-with-maximum-ones](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/2643-row-with-maximum-ones) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Two Pointers
