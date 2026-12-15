@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [1901-find-a-peak-element-ii](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/1901-find-a-peak-element-ii) |
+| [1992-find-all-groups-of-farmland](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2097-valid-arrangement-of-pairs](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/2097-valid-arrangement-of-pairs) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/2149-rearrange-array-elements-by-sign) |
@@ -241,6 +242,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0079-word-search](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0079-word-search) |
 | [0240-search-a-2d-matrix-ii](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0240-search-a-2d-matrix-ii) |
 | [1901-find-a-peak-element-ii](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/1901-find-a-peak-element-ii) |
+| [1992-find-all-groups-of-farmland](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2643-row-with-maximum-ones](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/2643-row-with-maximum-ones) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/3882-minimum-xor-path-in-a-grid) |
@@ -374,6 +376,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0079-word-search](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0079-word-search) |
+| [1992-find-all-groups-of-farmland](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/1992-find-all-groups-of-farmland) |
 | [2097-valid-arrangement-of-pairs](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/2097-valid-arrangement-of-pairs) |
 ## Eulerian Circuit
 |  |
@@ -425,4 +428,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0051-n-queens](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0051-n-queens) |
+## Breadth-First Search
+|  |
+| ------- |
+| [1992-find-all-groups-of-farmland](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/1992-find-all-groups-of-farmland) |
 <!---LeetCode Topics End-->
