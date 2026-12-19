@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [1901-find-a-peak-element-ii](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/1901-find-a-peak-element-ii) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2097-valid-arrangement-of-pairs](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/2097-valid-arrangement-of-pairs) |
@@ -265,6 +266,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0125-valid-palindrome) |
 | [0283-move-zeroes](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0283-move-zeroes) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/2149-rearrange-array-elements-by-sign) |
 | [3884-first-matching-character-from-both-ends](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/3884-first-matching-character-from-both-ends) |
 | [3983-subsequence-after-one-replacement](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/3983-subsequence-after-one-replacement) |
@@ -289,6 +291,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1844-replace-all-digits-with-characters](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/1844-replace-all-digits-with-characters) |
 | [1903-largest-odd-number-in-string](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/1903-largest-odd-number-in-string) |
 | [1915-number-of-wonderful-substrings](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/1915-number-of-wonderful-substrings) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2301-match-substring-after-replacement](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/2301-match-substring-after-replacement) |
