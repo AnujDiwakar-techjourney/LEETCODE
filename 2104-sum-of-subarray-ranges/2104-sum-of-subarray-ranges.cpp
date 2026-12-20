@@ -8,9 +8,7 @@ public:
         for(int i = 0; i <= n; i++) {
 
             while(!st.empty() &&
-                 (i == n ||
-                 (isMax ? nums[st.top()] < nums[i]
-                        : nums[st.top()] > nums[i]))) {
+                 (i == n ||(isMax ? nums[st.top()] < nums[i] : nums[st.top()] > nums[i]))) {
 
                 int mid = st.top();
                 st.pop();
