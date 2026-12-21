@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0152-maximum-product-subarray](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0152-maximum-product-subarray) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0162-find-peak-element) |
+| [0200-number-of-islands](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0200-number-of-islands) |
 | [0204-count-primes](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0204-count-primes) |
 | [0216-combination-sum-iii](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0216-combination-sum-iii) |
 | [0229-majority-element-ii](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0229-majority-element-ii) |
@@ -252,6 +253,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0073-set-matrix-zeroes](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0074-search-a-2d-matrix) |
 | [0079-word-search](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0079-word-search) |
+| [0200-number-of-islands](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0200-number-of-islands) |
 | [0240-search-a-2d-matrix-ii](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0240-search-a-2d-matrix-ii) |
 | [1901-find-a-peak-element-ii](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/1901-find-a-peak-element-ii) |
 | [1992-find-all-groups-of-farmland](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/1992-find-all-groups-of-farmland) |
@@ -345,6 +347,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0128-longest-consecutive-sequence) |
+| [0200-number-of-islands](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0547-number-of-provinces) |
 | [2076-process-restricted-friend-requests](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/2076-process-restricted-friend-requests) |
 ## Graph Theory
@@ -397,6 +400,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0079-word-search](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0079-word-search) |
+| [0200-number-of-islands](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0547-number-of-provinces) |
 | [1992-find-all-groups-of-farmland](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/1992-find-all-groups-of-farmland) |
 | [2097-valid-arrangement-of-pairs](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/2097-valid-arrangement-of-pairs) |
@@ -453,6 +457,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Breadth-First Search
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0547-number-of-provinces) |
 | [1992-find-all-groups-of-farmland](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/1992-find-all-groups-of-farmland) |
 ## Linked List
