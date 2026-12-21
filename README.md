@@ -345,10 +345,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0128-longest-consecutive-sequence) |
+| [0547-number-of-provinces](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0547-number-of-provinces) |
 | [2076-process-restricted-friend-requests](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/2076-process-restricted-friend-requests) |
 ## Graph Theory
 |  |
 | ------- |
+| [0547-number-of-provinces](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0547-number-of-provinces) |
 | [2076-process-restricted-friend-requests](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/2076-process-restricted-friend-requests) |
 | [2097-valid-arrangement-of-pairs](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/2097-valid-arrangement-of-pairs) |
 ## Counting
@@ -395,6 +397,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0079-word-search](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0079-word-search) |
+| [0547-number-of-provinces](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0547-number-of-provinces) |
 | [1992-find-all-groups-of-farmland](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/1992-find-all-groups-of-farmland) |
 | [2097-valid-arrangement-of-pairs](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/2097-valid-arrangement-of-pairs) |
 ## Eulerian Circuit
@@ -450,6 +453,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Breadth-First Search
 |  |
 | ------- |
+| [0547-number-of-provinces](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0547-number-of-provinces) |
 | [1992-find-all-groups-of-farmland](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/1992-find-all-groups-of-farmland) |
 ## Linked List
 |  |
