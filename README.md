@@ -68,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2256-minimum-average-difference](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/2301-match-substring-after-replacement) |
+| [2498-frog-jump-ii](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/2498-frog-jump-ii) |
 | [2643-row-with-maximum-ones](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/2643-row-with-maximum-ones) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
@@ -117,6 +118,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [1901-find-a-peak-element-ii](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/1901-find-a-peak-element-ii) |
+| [2498-frog-jump-ii](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/2498-frog-jump-ii) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -197,6 +199,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1838-frequency-of-the-most-frequent-element](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [1903-largest-odd-number-in-string](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/1903-largest-odd-number-in-string) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2498-frog-jump-ii](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/2498-frog-jump-ii) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Sliding Window
 |  |
