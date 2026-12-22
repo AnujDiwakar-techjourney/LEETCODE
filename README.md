@@ -93,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1915-number-of-wonderful-substrings](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/1915-number-of-wonderful-substrings) |
 | [2295-replace-elements-in-an-array](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/2301-match-substring-after-replacement) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Binary Search
 |  |
 | ------- |
@@ -201,6 +202,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1903-largest-odd-number-in-string](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/1903-largest-odd-number-in-string) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2498-frog-jump-ii](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/2498-frog-jump-ii) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Sliding Window
 |  |
@@ -218,6 +220,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0268-missing-number) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/1838-frequency-of-the-most-frequent-element) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Prefix Sum
 |  |
@@ -318,6 +321,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2301-match-substring-after-replacement](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/2301-match-substring-after-replacement) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/3884-first-matching-character-from-both-ends) |
 | [3983-subsequence-after-one-replacement](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/3983-subsequence-after-one-replacement) |
@@ -377,6 +381,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0229-majority-element-ii](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0229-majority-element-ii) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/1781-sum-of-beauty-of-all-substrings) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
