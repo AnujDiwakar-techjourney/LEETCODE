@@ -160,6 +160,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0070-climbing-stairs) |
 | [0204-count-primes](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0204-count-primes) |
+| [0231-power-of-two](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0268-missing-number) |
 | [0319-bulb-switcher](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0319-bulb-switcher) |
 | [0507-perfect-number](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0507-perfect-number) |
@@ -261,6 +262,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0078-subsets](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0078-subsets) |
+| [0231-power-of-two](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0268-missing-number) |
 | [1915-number-of-wonderful-substrings](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/1915-number-of-wonderful-substrings) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/3882-minimum-xor-path-in-a-grid) |
@@ -344,6 +346,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0002-add-two-numbers) |
 | [0050-powx-n](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0050-powx-n) |
 | [0206-reverse-linked-list](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0206-reverse-linked-list) |
+| [0231-power-of-two](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0231-power-of-two) |
 | [0509-fibonacci-number](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0509-fibonacci-number) |
 | [1922-count-good-numbers](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/1922-count-good-numbers) |
 ## Memoization
