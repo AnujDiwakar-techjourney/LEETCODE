@@ -161,6 +161,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0070-climbing-stairs) |
 | [0204-count-primes](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0204-count-primes) |
 | [0268-missing-number](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0319-bulb-switcher) |
 | [0507-perfect-number](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0509-fibonacci-number) |
 | [0877-stone-game](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0877-stone-game) |
@@ -503,4 +504,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/2104-sum-of-subarray-ranges) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
