@@ -166,6 +166,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0319-bulb-switcher](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0319-bulb-switcher) |
 | [0507-perfect-number](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0509-fibonacci-number) |
+| [0672-bulb-switcher-ii](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0672-bulb-switcher-ii) |
 | [0877-stone-game](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0877-stone-game) |
 | [1201-ugly-number-iii](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/1201-ugly-number-iii) |
 | [1903-largest-odd-number-in-string](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/1903-largest-odd-number-in-string) |
@@ -266,6 +267,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0191-number-of-1-bits](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0191-number-of-1-bits) |
 | [0231-power-of-two](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0268-missing-number) |
+| [0672-bulb-switcher-ii](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0672-bulb-switcher-ii) |
 | [1915-number-of-wonderful-substrings](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/1915-number-of-wonderful-substrings) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Matrix
@@ -433,6 +435,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0079-word-search](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0079-word-search) |
 | [0200-number-of-islands](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0547-number-of-provinces) |
+| [0672-bulb-switcher-ii](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0672-bulb-switcher-ii) |
 | [0733-flood-fill](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0733-flood-fill) |
 | [1992-find-all-groups-of-farmland](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/1992-find-all-groups-of-farmland) |
 | [2097-valid-arrangement-of-pairs](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/2097-valid-arrangement-of-pairs) |
@@ -491,6 +494,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0200-number-of-islands](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0547-number-of-provinces) |
+| [0672-bulb-switcher-ii](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0672-bulb-switcher-ii) |
 | [0733-flood-fill](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0733-flood-fill) |
 | [1992-find-all-groups-of-farmland](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/1992-find-all-groups-of-farmland) |
 ## Linked List
