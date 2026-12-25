@@ -269,6 +269,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0268-missing-number) |
 | [0672-bulb-switcher-ii](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0672-bulb-switcher-ii) |
 | [1915-number-of-wonderful-substrings](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/1915-number-of-wonderful-substrings) |
+| [2220-minimum-bit-flips-to-convert-number](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/2220-minimum-bit-flips-to-convert-number) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Matrix
 |  |
