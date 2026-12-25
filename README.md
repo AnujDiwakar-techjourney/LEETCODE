@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0051-n-queens](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0054-spiral-matrix) |
+| [0055-jump-game](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0055-jump-game) |
 | [0073-set-matrix-zeroes](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0075-sort-colors) |
@@ -207,6 +208,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0011-container-with-most-water) |
+| [0055-jump-game](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0055-jump-game) |
 | [0410-split-array-largest-sum](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0410-split-array-largest-sum) |
 | [0455-assign-cookies](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0455-assign-cookies) |
 | [0860-lemonade-change](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0860-lemonade-change) |
@@ -250,6 +252,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0005-longest-palindromic-substring) |
 | [0022-generate-parentheses](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0022-generate-parentheses) |
 | [0053-maximum-subarray](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0053-maximum-subarray) |
+| [0055-jump-game](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0055-jump-game) |
 | [0062-unique-paths](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0070-climbing-stairs) |
 | [0118-pascals-triangle](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0118-pascals-triangle) |
