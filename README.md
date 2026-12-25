@@ -49,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0283-move-zeroes) |
 | [0410-split-array-largest-sum](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0410-split-array-largest-sum) |
+| [0455-assign-cookies](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0455-assign-cookies) |
 | [0493-reverse-pairs](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0493-reverse-pairs) |
 | [0540-single-element-in-a-sorted-array](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0540-single-element-in-a-sorted-array) |
 | [0560-subarray-sum-equals-k](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0560-subarray-sum-equals-k) |
@@ -206,6 +207,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0011-container-with-most-water](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0011-container-with-most-water) |
 | [0410-split-array-largest-sum](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0410-split-array-largest-sum) |
+| [0455-assign-cookies](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0455-assign-cookies) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [1903-largest-odd-number-in-string](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/1903-largest-odd-number-in-string) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
@@ -227,6 +229,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0229-majority-element-ii](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0268-missing-number) |
+| [0455-assign-cookies](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0455-assign-cookies) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -307,6 +310,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0125-valid-palindrome) |
 | [0283-move-zeroes](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0283-move-zeroes) |
+| [0455-assign-cookies](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0455-assign-cookies) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/2149-rearrange-array-elements-by-sign) |
 | [3884-first-matching-character-from-both-ends](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/3884-first-matching-character-from-both-ends) |
@@ -377,6 +381,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0075-sort-colors) |
+| [0455-assign-cookies](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0455-assign-cookies) |
 ## Bubble Sort
 |  |
 | ------- |
