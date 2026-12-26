@@ -456,6 +456,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0225-implement-stack-using-queues](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0225-implement-stack-using-queues) |
 | [1021-remove-outermost-parentheses](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [2104-sum-of-subarray-ranges](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/2104-sum-of-subarray-ranges) |
@@ -548,4 +549,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0319-bulb-switcher) |
+## Design
+|  |
+| ------- |
+| [0225-implement-stack-using-queues](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0225-implement-stack-using-queues) |
+## Queue
+|  |
+| ------- |
+| [0225-implement-stack-using-queues](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0225-implement-stack-using-queues) |
 <!---LeetCode Topics End-->
