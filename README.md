@@ -108,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2301-match-substring-after-replacement](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/2301-match-substring-after-replacement) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3842-toggle-light-bulbs](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/3842-toggle-light-bulbs) |
+| [3941-password-strength](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/3941-password-strength) |
 ## Binary Search
 |  |
 | ------- |
@@ -369,6 +370,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3561-resulting-string-after-adjacent-removals](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/3884-first-matching-character-from-both-ends) |
 | [3894-traffic-signal-color](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/3894-traffic-signal-color) |
+| [3941-password-strength](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/3941-password-strength) |
 | [3983-subsequence-after-one-replacement](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/3983-subsequence-after-one-replacement) |
 ## Trie
 |  |
