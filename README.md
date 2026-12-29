@@ -229,6 +229,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0011-container-with-most-water](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0011-container-with-most-water) |
 | [0055-jump-game](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0055-jump-game) |
+| [0402-remove-k-digits](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0402-remove-k-digits) |
 | [0410-split-array-largest-sum](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0410-split-array-largest-sum) |
 | [0455-assign-cookies](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0455-assign-cookies) |
 | [0860-lemonade-change](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0860-lemonade-change) |
@@ -367,6 +368,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0131-palindrome-partitioning](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0131-palindrome-partitioning) |
 | [0205-isomorphic-strings](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0242-valid-anagram) |
+| [0402-remove-k-digits](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0402-remove-k-digits) |
 | [0796-rotate-string](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0796-rotate-string) |
 | [1021-remove-outermost-parentheses](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/1021-remove-outermost-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
@@ -488,6 +490,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0020-valid-parentheses) |
 | [0225-implement-stack-using-queues](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0232-implement-queue-using-stacks) |
+| [0402-remove-k-digits](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0503-next-greater-element-ii) |
 | [0735-asteroid-collision](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0735-asteroid-collision) |
@@ -580,6 +583,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Monotonic Stack
 |  |
 | ------- |
+| [0402-remove-k-digits](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0503-next-greater-element-ii) |
 | [0907-sum-of-subarray-minimums](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0907-sum-of-subarray-minimums) |
