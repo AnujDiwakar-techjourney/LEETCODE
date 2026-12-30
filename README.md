@@ -195,6 +195,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0507-perfect-number](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0509-fibonacci-number) |
 | [0672-bulb-switcher-ii](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0672-bulb-switcher-ii) |
+| [0738-monotone-increasing-digits](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0738-monotone-increasing-digits) |
 | [0877-stone-game](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0877-stone-game) |
 | [1201-ugly-number-iii](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/1201-ugly-number-iii) |
 | [1903-largest-odd-number-in-string](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/1903-largest-odd-number-in-string) |
@@ -235,6 +236,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0402-remove-k-digits](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0402-remove-k-digits) |
 | [0410-split-array-largest-sum](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0410-split-array-largest-sum) |
 | [0455-assign-cookies](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0455-assign-cookies) |
+| [0738-monotone-increasing-digits](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0738-monotone-increasing-digits) |
 | [0860-lemonade-change](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0860-lemonade-change) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [1903-largest-odd-number-in-string](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/1903-largest-odd-number-in-string) |
