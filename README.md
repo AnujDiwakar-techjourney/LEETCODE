@@ -103,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0017-letter-combinations-of-a-phone-number](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0073-set-matrix-zeroes](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0073-set-matrix-zeroes) |
 | [0128-longest-consecutive-sequence](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0128-longest-consecutive-sequence) |
+| [0146-lru-cache](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0146-lru-cache) |
 | [0205-isomorphic-strings](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0205-isomorphic-strings) |
 | [0229-majority-element-ii](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0242-valid-anagram) |
@@ -573,6 +574,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0002-add-two-numbers](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0002-add-two-numbers) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0019-remove-nth-node-from-end-of-list) |
+| [0146-lru-cache](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0146-lru-cache) |
 | [0206-reverse-linked-list](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0206-reverse-linked-list) |
 | [0237-delete-node-in-a-linked-list](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0237-delete-node-in-a-linked-list) |
 | [0328-odd-even-linked-list](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0328-odd-even-linked-list) |
@@ -595,6 +597,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Design
 |  |
 | ------- |
+| [0146-lru-cache](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0146-lru-cache) |
 | [0225-implement-stack-using-queues](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0232-implement-queue-using-stacks) |
 ## Queue
@@ -610,4 +613,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [0146-lru-cache](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0146-lru-cache) |
 <!---LeetCode Topics End-->
