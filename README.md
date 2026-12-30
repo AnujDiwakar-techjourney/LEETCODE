@@ -323,6 +323,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/2220-minimum-bit-flips-to-convert-number) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/3882-minimum-xor-path-in-a-grid) |
+| [3950-exactly-one-consecutive-set-bits-pair](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/3950-exactly-one-consecutive-set-bits-pair) |
 ## Matrix
 |  |
 | ------- |
