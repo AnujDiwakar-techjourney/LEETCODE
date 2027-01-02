@@ -72,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1004-max-consecutive-ones-iii](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/1004-max-consecutive-ones-iii) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
+| [1331-rank-transform-of-an-array](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/1331-rank-transform-of-an-array) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/1588-sum-of-all-odd-length-subarrays) |
@@ -120,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0496-next-greater-element-i](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0496-next-greater-element-i) |
 | [0560-subarray-sum-equals-k](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0560-subarray-sum-equals-k) |
 | [0904-fruit-into-baskets](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0904-fruit-into-baskets) |
+| [1331-rank-transform-of-an-array](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/1331-rank-transform-of-an-array) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/1636-sort-array-by-increasing-frequency) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/1781-sum-of-beauty-of-all-substrings) |
 | [1796-second-largest-digit-in-a-string](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/1796-second-largest-digit-in-a-string) |
@@ -288,6 +290,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0455-assign-cookies](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0455-assign-cookies) |
 | [0658-find-k-closest-elements](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0658-find-k-closest-elements) |
 | [0912-sort-an-array](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0912-sort-an-array) |
+| [1331-rank-transform-of-an-array](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/1331-rank-transform-of-an-array) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/1636-sort-array-by-increasing-frequency) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
