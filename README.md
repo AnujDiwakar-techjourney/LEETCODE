@@ -66,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0877-stone-game](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0877-stone-game) |
 | [0904-fruit-into-baskets](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0904-fruit-into-baskets) |
 | [0907-sum-of-subarray-minimums](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0907-sum-of-subarray-minimums) |
+| [0912-sort-an-array](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0912-sort-an-array) |
 | [1004-max-consecutive-ones-iii](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/1004-max-consecutive-ones-iii) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
@@ -163,6 +164,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0215-kth-largest-element-in-an-array](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0215-kth-largest-element-in-an-array) |
 | [0240-search-a-2d-matrix-ii](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0240-search-a-2d-matrix-ii) |
 | [0493-reverse-pairs](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0493-reverse-pairs) |
+| [0912-sort-an-array](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0912-sort-an-array) |
 ## Binary Indexed Tree
 |  |
 | ------- |
@@ -175,6 +177,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0493-reverse-pairs](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0493-reverse-pairs) |
+| [0912-sort-an-array](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0912-sort-an-array) |
 ## Ordered Set
 |  |
 | ------- |
@@ -274,6 +277,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0268-missing-number) |
 | [0455-assign-cookies](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0455-assign-cookies) |
+| [0912-sort-an-array](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0912-sort-an-array) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -699,8 +703,21 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0215-kth-largest-element-in-an-array) |
+| [0912-sort-an-array](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0912-sort-an-array) |
 ## Quickselect
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0215-kth-largest-element-in-an-array) |
+## Bucket Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0912-sort-an-array) |
+## Radix Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0912-sort-an-array) |
+## Counting Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0912-sort-an-array) |
 <!---LeetCode Topics End-->
