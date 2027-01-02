@@ -64,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0704-binary-search](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0704-binary-search) |
 | [0733-flood-fill](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0733-flood-fill) |
 | [0735-asteroid-collision](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0735-asteroid-collision) |
+| [0846-hand-of-straights](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0846-hand-of-straights) |
 | [0860-lemonade-change](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0860-lemonade-change) |
 | [0875-koko-eating-bananas](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0875-koko-eating-bananas) |
 | [0877-stone-game](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0877-stone-game) |
@@ -122,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0496-next-greater-element-i](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0496-next-greater-element-i) |
 | [0560-subarray-sum-equals-k](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0560-subarray-sum-equals-k) |
 | [0621-task-scheduler](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0621-task-scheduler) |
+| [0846-hand-of-straights](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0846-hand-of-straights) |
 | [0904-fruit-into-baskets](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0904-fruit-into-baskets) |
 | [1331-rank-transform-of-an-array](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/1331-rank-transform-of-an-array) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/1636-sort-array-by-increasing-frequency) |
@@ -261,6 +263,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0455-assign-cookies](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0455-assign-cookies) |
 | [0621-task-scheduler](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0621-task-scheduler) |
 | [0738-monotone-increasing-digits](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0738-monotone-increasing-digits) |
+| [0846-hand-of-straights](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0846-hand-of-straights) |
 | [0860-lemonade-change](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0860-lemonade-change) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [1903-largest-odd-number-in-string](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/1903-largest-odd-number-in-string) |
@@ -293,6 +296,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0455-assign-cookies](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0455-assign-cookies) |
 | [0621-task-scheduler](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0621-task-scheduler) |
 | [0658-find-k-closest-elements](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0658-find-k-closest-elements) |
+| [0846-hand-of-straights](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0846-hand-of-straights) |
 | [0912-sort-an-array](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0912-sort-an-array) |
 | [1331-rank-transform-of-an-array](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/1331-rank-transform-of-an-array) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/1636-sort-array-by-increasing-frequency) |
