@@ -115,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0560-subarray-sum-equals-k) |
 | [0904-fruit-into-baskets](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/0904-fruit-into-baskets) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/1781-sum-of-beauty-of-all-substrings) |
+| [1796-second-largest-digit-in-a-string](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/1796-second-largest-digit-in-a-string) |
 | [1915-number-of-wonderful-substrings](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/1915-number-of-wonderful-substrings) |
 | [2023-number-of-pairs-of-strings-with-concatenation-equal-to-target](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/2023-number-of-pairs-of-strings-with-concatenation-equal-to-target) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/2053-kth-distinct-string-in-an-array) |
@@ -387,6 +388,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1249-minimum-remove-to-make-valid-parentheses](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/1249-minimum-remove-to-make-valid-parentheses) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/1781-sum-of-beauty-of-all-substrings) |
+| [1796-second-largest-digit-in-a-string](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/1796-second-largest-digit-in-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/1844-replace-all-digits-with-characters) |
 | [1903-largest-odd-number-in-string](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/1903-largest-odd-number-in-string) |
 | [1915-number-of-wonderful-substrings](https://github.com/AnujDiwakar-techjourney/LEETCODE/tree/master/1915-number-of-wonderful-substrings) |
